@@ -177,7 +177,14 @@ Vakava Juniorit,Riverview Loppet,male,Leif,Hanson,3,20.0,Yes
 Vakava Juniorit,Seeley Hills Classic,female,Gabby,Vandendries,1,100.0,Yes
 Vakava Juniorit,Seeley Hills Classic,male,Josh,Albrecht,1,99.34,Yes
 Vakava Juniorit,Seeley Hills Classic,male,Leif,Hanson,2,98.68,Yes
-<<<<<<< HEAD
+Vakava Juniorit,Vasaloppet USA,female,Gabby,Vandendries,1,100.0,Yes
+Vakava Juniorit,Vasaloppet USA,female,Laura,Cattaneo,2,96.43,Yes
+Vakava Juniorit,Vasaloppet USA,female,Elena,Cattaneo,3,20.0,Yes
+Vakava Juniorit,Vasaloppet USA,female,Stephanie,Lewis,4,20.0,No
+Vakava Juniorit,Vasaloppet USA,male,Sam,Shaheen,1,92.24,Yes
+Vakava Juniorit,Vasaloppet USA,male,Josh,Albrecht,2,91.38,Yes
+Vakava Juniorit,Vasaloppet USA,male,Leif,Hanson,3,90.52,Yes
+Vakava Juniorit,Vasaloppet USA,male,Ian,Wright,4,87.93,No
 Vakava Others,Battle Creek Fifty K,male,Andy,Schakel,1,85.0,Yes
 Vakava Others,Battle Creek Fifty K,male,Mark,Ahlers,2,50.0,Yes
 Vakava Others,City of Lakes Loppet,male,Andy,Schakel,1,81.73,Yes
@@ -192,16 +199,13 @@ Vakava Others,Riverview Loppet,male,Hans,Harlane,2,25.42,Yes
 Vakava Others,Riverview Loppet,male,Zach,Pannkuk,3,20.0,Yes
 Vakava Others,Seeley Hills Classic,male,David,Christopherson,1,100.0,Yes
 Vakava Others,Seeley Hills Classic,male,Andy,Schakel,2,20.0,Yes
-=======
-Vakava Juniorit,Vasaloppet USA,female,Gabby,Vandendries,1,100.0,Yes
-Vakava Juniorit,Vasaloppet USA,female,Laura,Cattaneo,2,96.43,Yes
-Vakava Juniorit,Vasaloppet USA,female,Elena,Cattaneo,3,20.0,Yes
-Vakava Juniorit,Vasaloppet USA,female,Stephanie,Lewis,4,20.0,No
-Vakava Juniorit,Vasaloppet USA,male,Sam,Shaheen,1,92.24,Yes
-Vakava Juniorit,Vasaloppet USA,male,Josh,Albrecht,2,91.38,Yes
-Vakava Juniorit,Vasaloppet USA,male,Leif,Hanson,3,90.52,Yes
-Vakava Juniorit,Vasaloppet USA,male,Ian,Wright,4,87.93,No
->>>>>>> origin/main
+Vakava Others,Vasaloppet USA,male,Zach,Pannkuk,1,75.0,Yes
+Vakava Others,Vasaloppet USA,male,David,Folland,2,73.62,Yes
+Vakava Others,Vasaloppet USA,male,Mark,Ahlers,3,20.0,Yes
+Vakava Others,Vasaloppet USA,male,Hans,Harlane,4,20.0,No
+Vakava Others,Vasaloppet USA,male,Paul,Olson,5,20.0,No
+Vakava Others,Vasaloppet USA,male,Andy,Schakel,6,20.0,No
+Vakava Others,Vasaloppet USA,male,Haakon,Sigurslid,7,20.0,No
 Vakava Seniorit,Battle Creek Fifty K,female,Eva,Reinicke,1,61.76,Yes
 Vakava Seniorit,Battle Creek Fifty K,female,Adrienne,Keller,2,52.94,Yes
 Vakava Seniorit,Battle Creek Fifty K,male,Craig,Cardinal,1,96.0,Yes

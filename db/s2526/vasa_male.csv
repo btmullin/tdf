@@ -39,7 +39,7 @@ gender_place,first_name,last_name,age,age_advantage_event_points
 58,Thomas,Hardel,70,75.86206896551724
 29,Elijah,Hallgren,21,75.86206896551724
 47,Bill,Field,60,75.34482758620689
-30,Zachariah,Pannkuk,30,75.0
+30,Zach,Pannkuk,30,75.0
 31,Neil,Miller,40,74.13793103448276
 49,David,Folland,60,73.62068965517241
 32,Karl,Kroll,40,73.27586206896552
@@ -273,7 +273,7 @@ gender_place,first_name,last_name,age,age_advantage_event_points
 999,Charlie,Blasky,999,20.0
 999,Gary,Medin,999,20.0
 999,Martin,Richmond,999,20.0
-999,Andrew,Schakel,999,20.0
+999,Andy,Schakel,999,20.0
 999,Joe,Martin,999,20.0
 999,Matt,Peterson,999,20.0
 999,Jay,Adams,999,20.0

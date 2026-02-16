@@ -51,6 +51,46 @@ STANDINGS_TEAM_COL = "Team Name"
 STANDINGS_PLACE_COL = "Overall Place"
 
 
+def fmt_obj(obj):
+    """
+    Format objective tuple nicely.
+    Assumes objective = (sum_places, worst_place, -total_points)
+    """
+    parts = []
+    for i, x in enumerate(obj):
+        if isinstance(x, float):
+            # If it's the third element (neg points), flip sign for display
+            if i == 2:
+                parts.append(f"pts={-x:.2f}")
+            else:
+                parts.append(f"{x:.2f}")
+        else:
+            parts.append(str(x))
+    return "(" + ", ".join(parts) + ")"
+
+
+def log_status(prefix: str,
+               team_a: str,
+               team_b: str,
+               place_a: int,
+               place_b: int,
+               obj,
+               best_obj=None):
+    """
+    Unified logging for optimizer runs.
+    """
+    base = (
+        f"{prefix:<12} "
+        f"{team_a:<18}={place_a:>2}  "
+        f"{team_b:<18}={place_b:>2}  "
+        f"obj={fmt_obj(obj)}"
+    )
+
+    if best_obj is not None:
+        base += f"  best={fmt_obj(best_obj)}"
+
+    print(base)
+
 def norm_gender(g: str) -> str:
     g2 = g.strip().lower()
     if g2 in ("m", "male"):
@@ -272,7 +312,15 @@ def main() -> int:
         pB, ptsB = read_team_result(standings_csv_path, args.team_b)
         cur_obj = objective(pA, pB, ptsA, ptsB)
 
-        print(f"Initial: {args.team_a}={pA}, {args.team_b}={pB}, obj={cur_obj}")
+        log_status(
+            "Initial",
+            args.team_a,
+            args.team_b,
+            pA,
+            pB,
+            cur_obj,
+        )
+
 
         for i in range(1, args.iters + 1):
             nxt = neighbor(cur, men, women, rng)
@@ -298,10 +346,27 @@ def main() -> int:
 
             if best_obj is None or nxt_obj < best_obj:
                 best, best_places, best_obj = nxt, (pA2, pB2), nxt_obj
-                print(f"[best @ {i}] {args.team_a}={pA2} {args.team_b}={pB2} obj={nxt_obj}")
+                log_status(
+                    f"[best @{i}]",
+                    args.team_a,
+                    args.team_b,
+                    pA2,
+                    pB2,
+                    nxt_obj,
+                )
+
 
             if i % args.print_every == 0:
-                print(f"[iter {i}] current obj={cur_obj}, best obj={best_obj}")
+                log_status(
+                    f"[iter {i}]",
+                    args.team_a,
+                    args.team_b,
+                    pA,
+                    pB,
+                    cur_obj,
+                    best_obj=best_obj,
+                )
+
 
             if set(best_places) == {1, 2}:
                 print("Found a 1st+2nd pair!")
